@@ -1,0 +1,22 @@
+.calender_container{
+    display: grid;
+    grid-template-columns: repeat(7, 11fr);
+    row-gap: 10px;
+    column-gap: 10px;
+    }
+
+.date, .day{
+    background-color: aqua;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center ;
+    height: 50px;
+    font-size: 1.5em;
+}
+
+.day{
+    background-color: lightgray;
+    height: 30px;
+    font-size: 1em;
+}
